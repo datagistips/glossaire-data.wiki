@@ -1,2 +1,2 @@
 - [Glossaire de la data et de l'opendata](https://github.com/datagistips/glossaire-data/wiki/Glossaire-de-la-data-et-de-l'opendata)
-- Glossaire amusant de la data et de l'opendata
+- [Glossaire amusant de la data et de l'opendata](https://github.com/datagistips/glossaire-data/wiki/Glossaire-amusant-de-la-data-et-de-l'opendata)
