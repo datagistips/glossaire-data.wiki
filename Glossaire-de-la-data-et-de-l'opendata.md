@@ -1,7 +1,7 @@
 # glossaire-data
 Une proposition de glossaire de la data et de l'opendata
 
-Voir aussi le fil "les mots de la data" sur twitter : https://twitter.com/datagistips/status/1359237154971537418
+Voir aussi [le glossaire amusant de la data et de l'opendata](https://github.com/datagistips/glossaire-data/wiki/Glossaire-amusant-de-la-data-et-de-l'opendata)
 
 # A
 ### Administrateur de données
