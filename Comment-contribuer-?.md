@@ -1,5 +1,5 @@
 # Issue
-Ou bien faire une [Issue](https://github.com/datagistips/glossaire-data/issues) avec la définition, et je l'intègrerai
+Faire une [Issue](https://github.com/datagistips/glossaire-data/issues) avec la définition, et je l'intègrerai
 
 # Edition de page
 - Créer un compte github
