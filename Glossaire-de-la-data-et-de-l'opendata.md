@@ -3,7 +3,7 @@ Une proposition de glossaire de la data et de l'opendata
 
 Voir aussi [le glossaire amusant de la data et de l'opendata](https://github.com/datagistips/glossaire-data/wiki/Glossaire-amusant-de-la-data-et-de-l'opendata)
 
-# A
+## A
 ### Administrateur de données
 
 ### Agréger
@@ -25,7 +25,7 @@ Action visant à enlever toute mention d'information à caractère personnel dan
 ### Attribut
 Se dit d'une colonne d'un fichier de type tabulaire. Synonyme : colonne, variable
 
-# B
+## B
 ### Back-Office
 
 ### BAN
