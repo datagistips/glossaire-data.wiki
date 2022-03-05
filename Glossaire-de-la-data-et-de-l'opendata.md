@@ -9,6 +9,7 @@ Voir [l'article sur teamopendata à l'occasion de l'OpenDataDay2022](https://tea
 
 ## A
 ### Administrateur de données
+Personne chargée d'administrer le patrimoine* de données d'une structure, ou du serveur de bases de données de celle-ci.
 
 ### Agréger
 Action de calculer des indicateurs par groupe : sommes, médianes, moyennes, comptages,...
@@ -299,6 +300,9 @@ Mise A Jour de l'Information Cadastrale. Base de données appelée aussi matrice
 ### Matrice cadastrale
 
 ### MCD
+Modèle Conceptuel de Données : modélisation d'une base de données sous la forme de tables* liées par des relations d'appartenance de plusieurs types de  cardinalités (une entité appartient à une entité, ou à plusieurs, ou plusieurs entités peuvent appartenir aux mêmes entités).
+
+Ex : une table commune et une table département. Une commune appartient à un seul département. Un département contient plusieurs communes.
 
 ### Metadata
 Méta-données*
@@ -306,10 +310,14 @@ Méta-données*
 ### Méta-données
 Données sur les données. Il s'agit principalement de l'identité du producteur de la donnée, de sa date de création, de son mode de fabrication (généalogie), de son emprise géographique, du contexte et de l'objectif poursuivi par la production de la donnée.
 
+### Millésime
+Date (en général, l'année) de production d'une donnée.
+
 ### ML
 Machine Learning*
 
 ### MPD
+Modèle Physique de données. Déclinaison opérationnelle et pratique dérivée d'un Modèle Conceptuel de Doonnées (MCD*)
 
 ### Modèle
 
@@ -356,6 +364,10 @@ Façon d'écrire des noms de colonnes ou des variables dans un code information 
 Relié : snake_case, camelCase
 
 ### Paternité
+Citer la paternité d'un logiciel : action consistant à citer le producteur d'une base de données, le producteur pouvant être un individu, une structure (par ex. Ministère de l'Ecologie), un service (par ex. le service OpenData de la Métropole de Montpellier), ou une organisation (par ex. OpenStreetMap). En général, on associe à la paternité la licence* du jeu de données décidée par le producteur.
+
+### Patrimoine de données
+Ensemble des données d'une structure.
 
 ### PG
 
@@ -456,7 +468,9 @@ Initialement, il s'agit de techniques mathématiques dédiées à analyser des d
 
 ## T
 ### Table
-Ou table de données. Peut identifier un tableau de données, ou la table de données d'une base de données relationnelle.
+Ou table de données. Peut identifier un tableau de données. Se dit généralement d'une table de données stockée dans une base de données relationnelle.
+
+Voir MCD*
 
 ### TableSchema
 Format selon lequel décrire des données et établir des schémas ou standards de données. 
