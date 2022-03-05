@@ -462,9 +462,9 @@ Procédé d'extraction de données et d'informations dans des documents textuels
 
 ### XML
 
-## Auteurs
+## Contributeurs
 - Mathieu Rajerison
-- qui veut
+- qui veut ?
 
 ## Licence
 CC-BY-SA
