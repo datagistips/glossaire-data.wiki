@@ -1,7 +1,11 @@
 # glossaire-data
-Une proposition de glossaire de la data et de l'opendata
+Une proposition de glossaire de la data et de l'opendata.
 
-Voir aussi [le glossaire amusant de la data et de l'opendata](https://github.com/datagistips/glossaire-data/wiki/Glossaire-amusant-de-la-data-et-de-l'opendata)
+Si vous avez idées de noveaux termes ou bien de définitions (si possible concises), n'hésitez pas à [contribuer](https://github.com/datagistips/glossaire-data/wiki/Comment-contribuer-%3F)
+
+Il y a aussi [le glossaire amusant de la data et de l'opendata](https://github.com/datagistips/glossaire-data/wiki/Glossaire-amusant-de-la-data-et-de-l'opendata)
+
+Voir [l'article sur teamopendata à l'occasion de l'OpenDataDay2022](cf. https://teamopendata.org/t/comment-se-sont-deroules-les-derniers-open-data-days-au-bresil/3531/2?u=mrajerison)
 
 ## A
 ### Administrateur de données
@@ -44,6 +48,9 @@ Qualifie des données non synthétiques, proches de l'origine, conformes dans le
 
 ## C
 ### Calc
+
+### CamelCase
+
 ### Cadastre
 
 ### CSV
@@ -71,6 +78,8 @@ Identifiant d'une table* de données
 ### Code INSEE
 
 ### Colonne
+
+### Commun
 
 ### Croiser
 
@@ -178,6 +187,8 @@ Se dit d'une donnée mise à jour peu fréquemment, telle des données de recens
 ### Full-Stack
 
 ## G
+
+### Géo-commun
 ### GeoData
 Donnée géographique
 
@@ -403,6 +414,8 @@ Système d'Information Géographique. Infrastructure, logiciels et bases de donn
 ### Smart-Data
 Données issues des smart cities, ou villes intelligentes. Il peut s'agir de données chaudes*, issues de capteurs de trafic automobile, de qualité de l'air.
 
+### snake_case
+
 ### Source
 
 ### Souveraines
@@ -448,3 +461,10 @@ Procédé d'extraction de données et d'informations dans des documents textuels
 ### XLS
 
 ### XML
+
+## Auteurs
+- Mathieu Rajerison
+- qui veut
+
+## Licence
+CC-BY-SA
