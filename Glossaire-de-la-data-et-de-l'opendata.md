@@ -18,6 +18,8 @@ Séquence ordonnée d'opérations visant à résoudre un problème
 
 ### Alpha-numérique
 
+### ANCT
+
 ### Anonymisation
 Action visant à enlever toute mention d'information à caractère personnel dans des fichiers : prénom, nom, par exemple. Voir Pseudonymisation*
 
@@ -49,7 +51,10 @@ Qualifie des données non synthétiques, proches de l'origine, conformes dans le
 ## C
 ### Calc
 
-### CamelCase
+### camelCase
+Façon d'écrire des noms de colonnes ou des variables dans un code information en écriivant la première lettre de chaque élément en majuscules, et le reste en minuscules, sauf pour le premier élement. Exemple : nomCommune au lieu de 'nom de la commune' 
+
+Relié : snake_case, PascalCase
 
 ### Cadastre
 
@@ -111,7 +116,7 @@ Littératie à la donnée. Se dit de l'acculturation au monde du numérique, not
 Spécialiste de l'intelligence artificielle, chargé d'analyser des données grâce à aux statistiques et aux techniques d'apprentissage machine (Machine Learning).
 
 ### Data-Washing
-Action de promotion ou d'auto-promotion de la transparence consistant à communiquer en grande pompe sur des jeux de données qui s'avèreront au final de faible impact et faible valeur, soit du fait de leur contenu trop synthétique, soit du fait de leur faible qualité.
+Action de promotion ou d'auto-promotion de la transparence consistant à communiquer en grande pompe sur un ou plusieurs jeux de données qui s'avèreront au final de faible impact et faible valeur, soit du fait de leur trop faible précision, soit du fait de leur faible qualité ou niveau de réutilisabilité.
 
 ### Datagouv
 data.gouv.fr : portail national des données ouvertes
@@ -244,6 +249,12 @@ Institut national de la statistique et des études économique. Organisme public
 [jizon (ou djeillezonne, chacun son école)]Format de donnée hiérarchique couramment utilisé dans le web, et les API
 
 ## K
+
+### kebab-case
+Façon d'écrire des noms de colonnes ou des variables dans un code information en séparant les éléments par un tiret `-`. Exemple : nom-commune au lieu de 'nom de la commune'. A noter qu'il est peu utilisé dans les données ou les codes informatiques pour éviter la confusion avec l'opération de soustraction. On le trouve davantage dans des noms de dossiers : mon-dossier
+
+Relié : snake_case, camelCase, PascalCase
+
 ### KML
 
 ## L
@@ -338,6 +349,12 @@ Données ouvertes, sans limite de réutilisation, hormis celle de mentionner la 
 ### Output
 
 ## P
+
+### PascalCase
+Façon d'écrire des noms de colonnes ou des variables dans un code information en distinguant les éléments en initiant la première lettre en majuscules. Exemple : NomCommune au lieu de 'nom de la commune' 
+
+Relié : snake_case, camelCase
+
 ### Paternité
 
 ### PG
@@ -377,8 +394,11 @@ Logiciel de programmation très populaire, créé par Guido Van Rossum, avec des
 
 ### Requête
 
+### Réutilisable
+Se dit d'une donnée pouvant être ouverte et exploitée facilement. Dépend en général de l'interopérabilité format choisi, de la complexité structurelle et du niveau de documentation associé (richesse des méta-données)
+
 ### Réutiliser
-Action d'exploiter une donnée, par exemple pour en faire un article, un graphique, une carte, une API
+Action d'exploiter une donnée, par exemple pour en faire un article, un graphique, une carte, une API.
 
 ### RGPD
 Réglement Général pour la Protection des Données. Règlement européen protégeant les données personnelles des citoyens européens, notamment leur recueil sur les sites et plateformes internet.
@@ -417,6 +437,9 @@ Système d'Information Géographique. Infrastructure, logiciels et bases de donn
 Données issues des smart cities, ou villes intelligentes. Il peut s'agir de données chaudes*, issues de capteurs de trafic automobile, de qualité de l'air.
 
 ### snake_case
+Façon d'écrire des noms de colonnes ou des variables dans un code information en séparant les éléments, non par des espaces, mais des underscores. Exemple : nom_commune au lieu de 'nom de la commune'.
+
+Relié : camelCase*, PascalCase*
 
 ### Source
 
