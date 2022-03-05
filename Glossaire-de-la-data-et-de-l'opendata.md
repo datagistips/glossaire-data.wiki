@@ -52,7 +52,9 @@ Qualifie des données non synthétiques, proches de l'origine, conformes dans le
 ## Calc
 
 ## camelCase
-Façon d'écrire des noms de colonnes ou des variables dans un code information en écriivant la première lettre de chaque élément en majuscules, et le reste en minuscules, sauf pour le premier élement. Exemple : nomCommune au lieu de 'nom de la commune' 
+Façon d'écrire des noms de colonnes ou des variables dans un code informatique en écrivant la première lettre de chaque élément en majuscules, et le reste en minuscules, sauf pour le premier élément. 
+
+Ex. : nomCommune au lieu de 'nom de la commune' 
 
 Relié : snake_case, PascalCase
 
