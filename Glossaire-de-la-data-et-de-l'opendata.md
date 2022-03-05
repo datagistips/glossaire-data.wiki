@@ -65,7 +65,7 @@ Cellule d'un tableau : contient une valeur numérique, littérale ou alpha-numé
 ### Chaude
 Se dit d'une donnée mise à jour fréquemment, par exemple issue de capteurs
 
-## Clé/valeur
+### Clé/valeur
 Mécanisme d'association d'une variable (clé) avec une valeur. Par exemple utilisé dans JSON. Exemple : `{'age' : 39}`
 
 ### Clé primaire
