@@ -212,6 +212,8 @@ Donnée géographique
 ## GPU
 Géoportail de l'Urbanisme
 
+## Green-IT
+
 ## GTFS
 General Transit Feed Specification. Format de données, créé par Google, visant à décrire un réseau de bus dans son ensemble : points d'arrêts, horaires et lignes.
 
@@ -443,6 +445,9 @@ Système d'Information Géographique. Infrastructure, logiciels et bases de donn
 ## SIREN
 
 ## SIRENE
+
+## Smart City
+"Ville intelligente". Ville pilotée grâce à une série d'opérations automatisées, dont le recueil et l'exploitation de données. Ex. : éclairage intelligent, prédiction des embouteillages et passage des camions-bennes, vidéo-surveillance. 
 
 ## Smart-Data
 Données issues des smart cities, ou villes intelligentes. Il peut s'agir de données chaudes*, issues de capteurs de trafic automobile, de qualité de l'air.
