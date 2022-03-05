@@ -447,7 +447,7 @@ Système d'Information Géographique. Infrastructure, logiciels et bases de donn
 ## SIRENE
 
 ## Smart City
-"Ville intelligente". Ville pilotée grâce à une série d'opérations automatisées, dont le recueil et l'exploitation de données. Ex. : éclairage intelligent, prédiction des embouteillages et passage des camions-bennes, vidéo-surveillance. 
+"Ville intelligente". Ville pilotée grâce à une série d'opérations automatisées, issues par exemple du recueil et de l'exploitation de données dans l'espace public. Ex. : éclairage intelligent activé au passage de personnes, prédiction des embouteillages et passage des camions-bennes, vidéo-surveillance. 
 
 ## Smart-Data
 Données issues des smart cities, ou villes intelligentes. Il peut s'agir de données chaudes*, issues de capteurs de trafic automobile, de qualité de l'air.
