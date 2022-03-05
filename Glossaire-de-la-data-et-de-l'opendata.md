@@ -60,7 +60,7 @@ Comma Separated Value. Il s'agit d'un fichier texte où chaque colonne est sépa
 Chief Data Officer
 
 ### Cellule
-Cellule d'un tableau : contient une valeur numérique, littérale ou alpha-numérique ou une date ou une heure. A la croisée d'une ligne et d'une colonne d'un tableau.
+Cellule d'un tableau : contient une valeur numérique, littérale ou alpha-numérique* ou une date ou une heure. A la croisée d'une ligne et d'une colonne d'un tableau.
 
 ### Chaude
 Se dit d'une donnée mise à jour fréquemment, par exemple issue de capteurs
@@ -230,6 +230,8 @@ Institut national de la statistique et des études économique. Organisme public
 ### Inspire
 
 ### Interopérabilité
+
+### ISO-8601
 
 ## J
 ### Jeu de données
