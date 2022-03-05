@@ -5,7 +5,7 @@ Si vous avez idées de noveaux termes ou bien de définitions (si possible conci
 
 Il y a aussi [le glossaire amusant de la data et de l'opendata](https://github.com/datagistips/glossaire-data/wiki/Glossaire-amusant-de-la-data-et-de-l'opendata)
 
-Voir [l'article sur teamopendata à l'occasion de l'OpenDataDay2022](cf. https://teamopendata.org/t/comment-se-sont-deroules-les-derniers-open-data-days-au-bresil/3531/2?u=mrajerison)
+Voir [l'article sur teamopendata à l'occasion de l'OpenDataDay2022](https://teamopendata.org/t/comment-se-sont-deroules-les-derniers-open-data-days-au-bresil/3531/2?u=mrajerison)
 
 ## A
 ### Administrateur de données
