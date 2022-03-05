@@ -180,7 +180,9 @@ Aussi appelée matrice cadastrale, les fichiers fonciers sont les informations a
 ## Flux
 
 ## Folksonomie
-Procédé d'affinement et de structuration de bases de données basé sur un pilotage assez souple, piloté par la communauté, utilisé dans certains projets de bases de données collaboratives comme OpenStreetMap
+Processus collaboratif d'indexation, voire de structuration et de description de base de données basé sur un système de tags, à savoir un ensemble clé/valeur (tag/key en anglais), utilisé dans certains projets de bases de données collaboratives comme OpenStreetMap.
+
+Ex. : dans OpenStreetMap, la clé (ou key) `amenity` peut avoir plusieurs valeurs (value) telles que `cafe`, `biergarten`, `fast_food`. L'ensemble clé/valeur portant le nom de tag peut ainsi être `amenity=cafe`
 
 ## Fraîche
 
@@ -486,6 +488,9 @@ Fichier de données tabulaire constitué de lignes et de colonnes contenant des 
 Caractérise une forme ligne x colonne typique d'un tableau
 
 ## Tag
+Ensemble de clé/valeur utilisé par exemple dans OpenStreetMap. 
+
+Ex. : `highway=residential`, `maxspeed=50`
 
 ## Text mining
 Procédé d'extraction de données et d'informations dans des documents textuels.
