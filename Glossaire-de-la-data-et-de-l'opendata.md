@@ -1,6 +1,6 @@
 Une proposition de glossaire de la data et de l'opendata.
 
-Si vous avez idées de noveaux termes ou bien de définitions (si possible concises), n'hésitez pas à [contribuer](https://github.com/datagistips/glossaire-data/wiki/Comment-contribuer-%3F)
+Si vous avez idées de nouveaux termes ou bien de définitions (si possible concises), n'hésitez pas à [contribuer](https://github.com/datagistips/glossaire-data/wiki/Comment-contribuer-%3F)
 
 Il y a aussi [le glossaire amusant de la data et de l'opendata](https://github.com/datagistips/glossaire-data/wiki/Glossaire-amusant-de-la-data-et-de-l'opendata)
 
@@ -286,9 +286,9 @@ Entité d'un tableau de données, à laquelle sont associées certaines caracté
 Aussi appelée Loi Pour une République Numérique. Datant de 2016, elle promulgue l'opendata par défaut pour les données, sauf certaines exceptions telles que des données dont la connaissance pourrait porter atteinte à la sécurité intérieure, ou de données médicales et personnelles.
 
 ## LOM
+Loi d'Orientation des Mobilités
 
-# L
-# LPRN
+## LPRN
 Loi Pour une République Numérique. Aussi appelée Loi Lemaire.
 
 # M
