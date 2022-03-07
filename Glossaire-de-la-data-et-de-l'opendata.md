@@ -506,8 +506,10 @@ Procédé d'extraction de données et d'informations dans des documents textuels
 
 ## Variable
 
+# W
 ## Wikidata
 
+# X
 ## XLS
 
 ## XML
