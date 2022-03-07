@@ -10,6 +10,9 @@ Voir [l'article sur teamopendata à l'occasion de l'OpenDataDay2022](https://tea
 ## Administrateur de données
 Personne chargée d'administrer le patrimoine* de données d'une structure, ou du serveur de bases de données de celle-ci.
 
+## Agile
+Mode de gestion et de conduite de projet fondé sur l'incrémentation, l'itération et la prise en compte rapide du retour utilisateurs.
+
 ## Agréger
 Action de calculer des indicateurs par groupe : sommes, médianes, moyennes, comptages,...
 
@@ -26,10 +29,16 @@ Action visant à enlever toute mention d'information à caractère personnel dan
 ## API
 [appéi]
 
+## ARAFER
+
 ## Array
 
 ## Attribut
 Se dit d'une colonne d'un fichier de type tabulaire. Synonyme : colonne, variable
+
+## AWS
+
+## Azure
 
 # B
 ## Back-Office
@@ -49,6 +58,8 @@ Se dit d'une colonne d'un fichier de type tabulaire. Synonyme : colonne, variabl
 Qualifie des données non synthétiques, proches de l'origine, conformes dans leur structure et leur contenu à ce qu'elles étaient au départ, au plus près de leur recueil.
 
 # C
+## CADA
+
 ## Calc
 
 ## camelCase
@@ -59,6 +70,8 @@ Ex. : nomCommune au lieu de 'nom de la commune'
 Relié : snake_case, PascalCase
 
 ## Cadastre
+
+## Creative Commons
 
 ## CSV
 Comma Separated Value. Il s'agit d'un fichier texte où chaque colonne est séparée par une virgule. Il très utilisé dans le milieu de la Data, et aussi très apprécié pour son haut niveau d'interopérabilité.
@@ -88,6 +101,11 @@ Identifiant d'une table* de données
 
 ## Commun
 
+## Coordonnées
+Position dans l'espace d'un objet (en X et Y, ou en longitude, latitude)
+
+Voir : long lat
+
 ## Croiser
 
 ## Crowd-Sourcing
@@ -108,6 +126,8 @@ Données. Peut englober les données ouvertes (OpenData), personnelles (SelfData
 Terme utilisé pour signifier des décisions ou des politiques publiques pilotées par l'analyse de données.
 
 ## Data-Engineer
+
+## Datagramme
 
 ## Data-Literacy
 Littératie à la donnée. Se dit de l'acculturation au monde du numérique, notamment celui de la donnée : savoir lire un fichier de données, accéder et trouver des statistiques par soi-même.
@@ -130,6 +150,11 @@ Jeu de données. Ensemble de fichiers de données pour un sujet ou une thématiq
 Datavisualisation. Représentations visuelles des données sous la forme de graphiques, de cartes, d'applications interactives.
 
 ## Déclaration des Droits de l'Homme et du Citoyen
+
+## Design Thinking
+Pensée Design.
+
+Mode de création de produit (application, solution) fondé sur le prototypage, le retour utilisateurs et l'itération.
 
 ## DINUM
 Direction Interministérielle du Numérique
@@ -160,6 +185,19 @@ Entrepreneurs d'Intérêt Général
 
 ## Encodage
 
+## Entité
+
+## Entrepôt de données
+
+## EPSG
+European Petroleum Survey Group.
+
+Groupe créé en 1985 ayant attribué des codes aux systèmes de projection
+
+Voir aussi : système de projection
+
+Ex. : EPSG:4326 (WGS84, en général pour les GPS), EPSG:2154 (Lambert 93, adapté au territoire métropolitain, voire européen)
+
 ## Etalab
 
 ## ETL
@@ -175,6 +213,8 @@ Technique d'extraction et de validation de chaîne de caractères selon certains
 # F
 ## FCD
 Floating Car Data.
+
+## Fichier plat
 
 ## Fichiers fonciers
 Aussi appelée matrice cadastrale, les fichiers fonciers sont les informations associées aux parcelles cadastrales du territoire.
@@ -197,24 +237,52 @@ Se dit d'une donnée mise à jour peu fréquemment, telle des données de recens
 
 # G
 
+## GAFAM
+Google Apple Facebook Amazon Microsoft
+
 ## Géo-commun
+
+## Géocodage
+Process visant à attribuer des coordonnées* géodésiques à des entités, par exemple en fonction de leur adresse.
+
+Voir aussi : BAN, BANO
+
 ## GeoData
 Donnée géographique
 
 ## GeoJSON
+Extension du format JSON pour la géographie.
 
 ## Géomatique
 
 ## Géoportail
 
 ## Git
+Système de versionnement* et de traçage du code
 
 ## Github
 
 ## Gitlab
 
+## GPKG
+Format de données spatial libre, proche de Spatialite.
+
 ## GPU
 Géoportail de l'Urbanisme
+
+## Granularié
+Grain, précision ou échelle d'appréciation d'une donnée. Plus une donnée est granulaire et plus elle est précise. Les opérations d'agrégation* réduisent la granularité d'une donnée.
+
+Ex. : donnée à l'adresse plutôt qu'à l'IRIS*
+
+## Graphe
+Se réfère en général à des données relationnelles, sous forme de réseaux, à savoir des noeuds (nodes) connectés par arêtes (edges). 
+
+Ex. : données généalogiques, qui-suit-qui de twitter, transactions financières.
+
+Peut aussi qualifier un graphique
+
+Relié : théorie des graphes
 
 ## Green-IT
 
@@ -229,6 +297,18 @@ General Transit Feed Specification. Format de données, créé par Google, visan
 
 ## IGN
 
+## Imputation
+Action visant à prédire une valeur là où elle était absente.
+
+Ex. : imputation de données de trafic routier, suite à la défaillance d'un compteur
+
+## Incrémental
+
+## Inférence
+Action visant à prédire une valeur.
+
+## Infographie
+
 ## Informations
 
 ## Input
@@ -242,7 +322,19 @@ Institut national de la statistique et des études économique. Organisme public
 
 ## Interopérabilité
 
+## IoT
+Internet of Things
+
+Internet des Objets
+
+Domaine associé à la domotique ou à l'interaction d'objets du quotidien (montres, réfrigérateurs, télévision) avec le web.
+
+## IRIS
+Subdivision du territoire inférieure à la commune (infracommunale), proche des quartiers d'une ville, contenant autour de 2000 habitants.
+
 ## ISO-8601
+
+## Itération
 
 # J
 ## Jeu de données
@@ -264,6 +356,8 @@ Relié : snake_case, camelCase, PascalCase
 ## KML
 
 # L
+## Lean
+
 ## LibreOffice
 
 ## Licences
@@ -288,6 +382,9 @@ Aussi appelée Loi Pour une République Numérique. Datant de 2016, elle promulg
 ## LOM
 Loi d'Orientation des Mobilités
 
+## Long lat
+Qualifie les coordonnées longitude, latitude GPS d'un point dans l'espace.
+
 ## LPRN
 Loi Pour une République Numérique. Aussi appelée Loi Lemaire.
 
@@ -302,12 +399,16 @@ Mise A Jour de l'Information Cadastrale. Base de données appelée aussi matrice
 
 ## Mapillary
 
+## Massification
+
 ## Matrice cadastrale
 
 ## MCD
 Modèle Conceptuel de Données : modélisation d'une base de données sous la forme de tables* liées par des relations d'appartenance de plusieurs types de  cardinalités (une entité appartient à une entité, ou à plusieurs, ou plusieurs entités peuvent appartenir aux mêmes entités).
 
 Ex : une table commune et une table département. Une commune appartient à un seul département. Un département contient plusieurs communes.
+
+## MERISE
 
 ## Metadata
 Méta-données*
@@ -347,7 +448,11 @@ Valeur associée à la non-connaissance de donnée dans un tableau.
 
 ## Normalisation
 
+## Notebook
+
 # O
+## Objet
+
 ## ODbL
 
 ## OpendatArchives
@@ -359,6 +464,8 @@ Site internet compilant et archivant un (grand) ensemble de données ouvertes, c
 
 ## OpenData
 Données ouvertes, sans limite de réutilisation, hormis celle de mentionner la source (paternité) et le millésime (date de la donnée). Dans certains cas, nécessite également de repartager à l'identique, soit en opendata. Voir le terme licences pour plus de détails.
+
+## OpenFoodFacts
 
 ## OSM
 
@@ -383,9 +490,14 @@ Ensemble des données d'une structure.
 
 ## Portail
 
+## Postgre
+
 ## PR
 
 ## Producteur
+
+## Programme informatique
+Voir aussi : script
 
 ## Privacy by Design
 
@@ -398,7 +510,15 @@ Logiciel de programmation très populaire, créé par Guido Van Rossum, avec des
 # R
 ## R
 
+
+## Raffiner
+
 ## Rapport Bothorel
+
+## Raster
+Image géoréférencée dans l'espace
+
+Voir aussi : TIF
 
 ## Redresser
 
@@ -433,10 +553,18 @@ Document listant les variables d'un fichier de données, et leur signification. 
 ## Scraping
 Technique d'extraction de données et d'informations structurées depuis des pages web.
 
+## Script
+Code informatique, visant par exemple à produire des indicateurs, ou à enrichir des données à partir de données initiales.
+
+Voir aussi : programme
+
 ## Self Data
 Données à caractère personnel.
 
 ## Sémantique
+
+## Sérendipidité
+Faire un usage insoupçonné, par ex. d'une donnée.
 
 ## Serveur
 
@@ -445,6 +573,12 @@ Ensemble des données pivots et de référence à format impact économique et s
 
 ## SGD
 Superviseur.e Général.e de la Donnée. Personne chargée d'animer la communauté des producteurs de données, d'alimenter le catalogue de données ouvertes, d'accroître la qualité des données de son organisation, et d'augmenter leur niveau de réutilisation par des tiers. Voir CDO*
+
+## Shapefile
+Format propriétaire d'ESRI, assez courant dans le monde du SIG*.
+
+## SHP
+Extension du format propriétaire ESRI Shapefile
 
 ## SIG
 Système d'Information Géographique. Infrastructure, logiciels et bases de données visant à stocker, administrer et analyser des données à composante spatiale.
@@ -477,6 +611,11 @@ Document listant les variables d'un fichier de données, et leur signification. 
 ## Statistiques
 Initialement, il s'agit de techniques mathématiques dédiées à analyser des données et en révéler certains motifs : corrélations, classifications. Terme également attribué aux données.
 
+## Système de projection
+Grille de référence selon laquelle positionner des objets dans l'espace. Peut être de forme sphérique, conique, cylindrique,...
+
+Ex. :  WGS84, Pseudo-Mercator, RGF93
+
 # T
 ## Table
 Ou table de données. Peut identifier un tableau de données. Se dit généralement d'une table de données stockée dans une base de données relationnelle.
@@ -500,6 +639,12 @@ Ex. : `highway=residential`, `maxspeed=50`
 ## Text mining
 Procédé d'extraction de données et d'informations dans des documents textuels.
 
+## TIF
+Format d'image raster*
+
+## Trace
+Qualifie les traces de consultation d'un internaute sur le web, ou bien le trajet d'un utilisateur de GPS.
+
 ## Traitable
 
 ## Trier
@@ -509,8 +654,15 @@ Procédé d'extraction de données et d'informations dans des documents textuels
 
 ## Variable
 
+## Versionnement
+Sauvegarde d'un état bien précis et retrouvable du code, permettant de le tracer et de revenir à des versions antérieures de ce dernier.
+
+Voir aussi : git
+
 # W
 ## Wikidata
+
+## Wikipedia
 
 # X
 ## XLS
