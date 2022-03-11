@@ -149,6 +149,11 @@ Jeu de données. Ensemble de fichiers de données pour un sujet ou une thématiq
 ## Dataviz
 Datavisualisation. Représentations visuelles des données sous la forme de graphiques, de cartes, d'applications interactives.
 
+## DDL
+Data Definition Language
+
+Langage de programmation pour manipuler les structures de données d'une base de données (noms des colonnes, types), et non les données elles-mêmes (non le contenu).
+
 ## Déclaration des Droits de l'Homme et du Citoyen
 
 ## Design Thinking
