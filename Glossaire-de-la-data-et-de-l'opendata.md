@@ -204,13 +204,16 @@ Voir aussi : système de projection
 Ex. : EPSG:4326 (WGS84, en général pour les GPS), EPSG:2154 (Lambert 93, adapté au territoire métropolitain, voire européen)
 
 ## Etalab
+Etalab est une Mission de la DINUM* chargée, entre autres, d'alimenter et faire évoluer le portail data.gouv.fr
 
 ## ETL
+Logiciel Extract-Transform-Load permettant d'extraire de la donnée de différents entrepôts de données, de la transformer pour l'intégrer sous une autre forme dans ces mêmes entrepôts*, ou la migrer sous d'autres entrepôts.
 
 ## Excel
 Logiciel permettant de produire des tableaux de données et de faire des graphiques. Equivalent libre : OpenOffice ou LibreOffice
 
-## Explicabilité
+## Explicable
+Se dit d'un algorithme dont le code a été rendu public et en même temps expliqué soit par des termes simples, soit par un procédé de facilitation graphique visant à mieux en comprendre la logique ainsi que la finalité.
 
 ## Expression régulière
 Technique d'extraction et de validation de chaîne de caractères selon certains formats, par exemple des numéros de téléphone, des mails, des dates.
@@ -220,6 +223,9 @@ Technique d'extraction et de validation de chaîne de caractères selon certains
 Floating Car Data.
 
 ## Fichier plat
+Fichier ayant une présence physique dans le répertoire d'un ordinateur, que l'on peut en général déplacer d'un dossier à un autre.
+
+Ex. : fichier Excel, ods
 
 ## Fichiers fonciers
 Aussi appelée matrice cadastrale, les fichiers fonciers sont les informations associées aux parcelles cadastrales du territoire.
@@ -231,7 +237,13 @@ Processus collaboratif d'indexation, voire de structuration et de description de
 
 Ex. : dans OpenStreetMap, la clé (ou key) `amenity` peut avoir plusieurs valeurs (value) telles que `cafe`, `biergarten`, `fast_food`. L'ensemble clé/valeur portant le nom de tag peut ainsi être `amenity=cafe`
 
+## Format
+Type d'un fichier, par exemple Excel, plat, JSON, ODS. L'extension* d'un fichier définit souvent son format.
+
 ## Fraîche
+Se dit d'une donnée récente
+
+Voir aussi : froide, chaude
 
 ## Froide
 Se dit d'une donnée mise à jour peu fréquemment, telle des données de recensement général de population mises à jour de façon pluri-anuelle.
@@ -259,6 +271,9 @@ Donnée géographique
 Extension du format JSON pour la géographie.
 
 ## Géomatique
+
+## Géométrie
+Qualifie la composante spatiale d'une donnée géographique.
 
 ## Géoportail
 
@@ -293,6 +308,9 @@ Relié : théorie des graphes
 
 ## GTFS
 General Transit Feed Specification. Format de données, créé par Google, visant à décrire un réseau de bus dans son ensemble : points d'arrêts, horaires et lignes.
+
+# H
+## Harmoniser
 
 # I
 ## IA
@@ -493,18 +511,25 @@ Ensemble des données d'une structure.
 
 ## Pipeline
 
+## Plateforme
+
 ## Portail
 
 ## Postgre
 
 ## PR
+Pull Request
+
+Il s'agit, sous github* ou gitlab* d'une contribution d'un utilisateur à un projet, attendant la validation de son administrateur. Cette contribution peut être de nature corrective (corriger un bug) ou évolutive (ajouter une fonctionnalité).
 
 ## Producteur
+C'est l'instance ayant initié un jeu de données et l'a produit pour le diffuser sous un certain format.
 
 ## Programme informatique
 Voir aussi : script
 
 ## Privacy by Design
+Mode de conception de sites web, de portails et de plateformes visant à intégrer par défaut le respect des données personnelles de ses utilisateurs.
 
 ## Pseudonymisation
 Procédé d'anonymisation visant à sustituer dans un fichier de données, toute mention d'un individu identifiable par exemple par un prénom et un nom, par un pseudonyme
@@ -514,9 +539,10 @@ Logiciel de programmation très populaire, créé par Guido Van Rossum, avec des
 
 # R
 ## R
-
+Logiciel de statistiques libre et ouvert permettant aussi de créer des applications type dataviz.
 
 ## Raffiner
+Action visant à augmenter la valeur ajoutée d'une donnée en la rendant de meilleure qualité ou en l'enrichissant de variables à forte valeur ajoutée.
 
 ## Rapport Bothorel
 
@@ -528,16 +554,21 @@ Voir aussi : TIF
 ## Redresser
 
 ## Référence cadastrale
+Identifiant d'une parcelle composé du code commune ou code INSEE*, de l'identifiant de section, de feuille cadastrale et du numéro parcellaire.
 
 ## Référentiel
 
 ## Relations
 
 ## Reproductible
+Se dit d'un code ou d'un algorithme dont l'ouverture et la facilité d'exécution assurent la réplicabilité par tout utilisateur.
 
 ## RDF
 
 ## Requête
+Se dit en général d'un calcul exécuté dans un système de gestion de bases de données relationnelles pour extraire certaines informations d'une ou de plusieurs tables*.
+
+Voir aussi : SQL
 
 ## Réutilisable
 Se dit d'une donnée pouvant être ouverte et exploitée facilement. Dépend en général de l'interopérabilité format choisi, de la complexité structurelle et du niveau de documentation associé (richesse des méta-données)
@@ -653,11 +684,14 @@ Qualifie les traces de consultation d'un internaute sur le web, ou bien le traje
 ## Traitable
 
 ## Trier
+Action visant à ordonner une donnée, par exemple par ordre alphabétique, ou bien par une variable numérique telle que la population (de façon ascendante ou descendante).
 
 # V
 ## Valider
+Action consistant à valider un fichier de données, notamment sa qualité et son respect de certaines spécifications (sur sa structure, son contenu, son format).
 
 ## Variable
+Qualifie la colonne d'un tableau, contenant les caractéristiques associées aux entités ou lignes du tableau.
 
 ## Versionnement
 Sauvegarde d'un état bien précis et retrouvable du code, permettant de le tracer et de revenir à des versions antérieures de ce dernier.
@@ -665,14 +699,31 @@ Sauvegarde d'un état bien précis et retrouvable du code, permettant de le trac
 Voir aussi : git
 
 # W
+## WKT
+Well-Know Text
+
+Formalisation d'une géométrie sous la forme d'une chaîne de caractères.
+
+Ex. pour une ligne : `LINESTRING(3 4,10 50,20 25)`
+
 ## Wikidata
 
 ## Wikipedia
 
 # X
 ## XLS
+Extension des fichiers du logiciel de tableur Excel de la suite Office.
 
 ## XML
+Format de fichier contenant des données ou des informations encerclées par des balises. HTML, pour les pages web, en est dérivé.
+
+Ex. 
+```
+   <person id="mrajerison">
+      <lastName>Rajerison, Matthew</lastName>
+      <firstName>Mathieu</firstName>
+   </person>
+```
 
 # Contributeurs
 - Mathieu Rajerison
